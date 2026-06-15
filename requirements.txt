@@ -1,0 +1,9 @@
+django==4.2.30 
+djangorestframework==3.14.0 
+django-cors-headers==4.3.0 
+psycopg2-binary==2.9.9 
+azure-storage-blob==12.19.0 
+django-storages==1.14.2 
+whitenoise==6.6.0 
+gunicorn==21.2.0 
+python-decouple==3.8 
